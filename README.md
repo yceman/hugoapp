@@ -1,0 +1,2 @@
+# hugoapp
+HugoGoio App
